@@ -15,7 +15,7 @@ export default function Page() {
       {/* Header and Navigation */}
       <div className="relative z-10">
         <header className="bg-white text-black dark:bg-[#30363D]/80 dark:text-white flex justify-between items-center p-3 lg:justify-center">
-          <Link href="/signup" className="ml-16">Join our community</Link>
+          <Link href="/signup" className="ml-16 md:ml-75">Join our community</Link>
           {/* Mobile menu icon */}
           <button
             onClick={() => setIsOpen(true)}
@@ -26,12 +26,12 @@ export default function Page() {
         </header>
 
         {/* Main nav */}
-        <div className="flex flex-col lg:flex-row items-center px-4 sm:px-6 py-4">
+        <div className="flex flex-col lg:flex-row items-center px-4 sm:px-6 py-4 md:flex-row">
           <Image
             src={theme === 'light' ? '/logo2.png' : '/logo.png'}
             width={200}
             height={100}
-            className="block mb-0 ml-[-200] lg:mb-0 w-24 sm:w-32 md:w-48 lg:w-auto lg:ml-0"
+            className="block mb-0 ml-[-200] lg:mb-0 w-24 sm:w-32 md:w-48 lg:w-auto lg:ml-0 md:ml-0"
             alt="logo"
           />
 
@@ -82,60 +82,60 @@ export default function Page() {
           {/* Decorative Images - Responsive positioning */}
           <div className="absolute inset-0 overflow-hidden">
             {/* Central logo circle - Responsive sizing and positioning */}
-            <div className="w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 lg:w-34 lg:h-34 rounded-full bg-white overflow-hidden flex items-center justify-center absolute left-1/2 top-1/3 sm:top-1/4 transform -translate-x-1/2 -translate-y-1/2 z-1 lg:left-100 lg:top-70 top-45">
+            <div className="w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 lg:w-34 lg:h-34 rounded-full bg-white overflow-hidden flex items-center justify-center absolute left-1/2 top-1/3 sm:top-1/4 transform -translate-x-1/2 -translate-y-1/2 z-1 lg:left-100 lg:top-70 top-45 md:top-55 md:left-100">
               <Image
                 src="/logo2.png"
                 width={80}
                 height={40}
-                className="w-18 h-14 sm:w-10 sm:h-5 md:w-12 md:h-6 lg:w-26 lg:h-24 object-contain"
+                className="w-18 h-14 sm:w-10 sm:h-5 md:w-22 md:h-26 lg:w-26 lg:h-24 object-contain"
                 alt="logo"
               />
             </div>
 
             {/* Decorative frames - Responsive positioning and sizing */}
-            <div className="absolute left-23 mt-2 top-1/3 sm:top-1/4 transform -translate-x-1/2 -translate-y-1/2 translate-x-16 sm:translate-x-20 md:translate-x-24 lg:translate-x-4 lg:left-100">
+            <div className="absolute left-23 mt-2 top-1/3 sm:top-1/4 transform -translate-x-1/2 -translate-y-1/2 translate-x-16 sm:translate-x-20 md:translate-x-24 lg:translate-x-4 lg:left-100 md:left-80 ">
               <Image
                 src="/Frame 72.png"
                 width={150}
                 height={75}
-                className="w-26 h-28 sm:w-20 sm:h-10 md:w-24 md:h-12 lg:w-4 lg:h-140 xl:w-40 xl:h-120 object-contain"
+                className="w-26 h-28 sm:w-20 sm:h-10 md:w-44 md:h-102 lg:w-4 lg:h-140 xl:w-40 xl:h-120 object-contain"
                 alt="decorative frame"
               />
             </div>
 
-            <div className="absolute left-30 top-1/3 mt-6 sm:top-1/4 transform -translate-x-1/2 -translate-y-1/2 -translate-x-16 sm:-translate-x-20 md:-translate-x-24 lg:-translate-x-32 lg:left-92 lg:mt-16">
+            <div className="absolute left-30 top-1/3 mt-6 sm:top-1/4 transform -translate-x-1/2 -translate-y-1/2 -translate-x-16 sm:-translate-x-20 md:-translate-x-24 lg:-translate-x-32 lg:left-92 lg:mt-16 md:mt-16 md:left-82">
               <Image
                 src="/Frame 75.png"
                 width={150}
                 height={75}
-                className="w-26 h-28 sm:w-20 sm:h-10 md:w-24 md:h-12 lg:w-52 lg:h-56 xl:w-40 xl:h-60 object-contain"
+                className="w-26 h-28 sm:w-20 sm:h-10 md:w-44 md:h-102 lg:w-52 lg:h-56 xl:w-40 xl:h-60 object-contain"
                 alt="decorative frame"
               />
             </div>
 
-            <div className="absolute left-26 top-1/3 sm:top-1/4 transform -translate-x-1/2 -translate-y-1/2 translate-x-16 sm:translate-x-20 md:translate-x-24 lg:translate-x-32 translate-y-12 sm:translate-y-16 md:translate-y-20 lg:translate-y-24 lg:left-70 lg:mt-4">
+            <div className="absolute left-26 top-1/3 sm:top-1/4 transform -translate-x-1/2 -translate-y-1/2 translate-x-16 sm:translate-x-20 md:translate-x-24 lg:translate-x-32 translate-y-12 sm:translate-y-16 md:translate-y-20 lg:translate-y-24 lg:left-70 lg:mt-4 md:left-80 md:mt-[-90]">
               <Image
                 src="/Frame 74.png"
                 width={150}
                 height={75}
-                className="w-26 h-28 sm:w-20 sm:h-10 md:w-24 md:h-12 lg:w-52 lg:h-28 xl:w-40 xl:h-40 object-contain"
+                className="w-26 h-28 sm:w-20 sm:h-10 md:w-44 md:h-102 lg:w-52 lg:h-28 xl:w-40 xl:h-40 object-contain"
                 alt="decorative frame"
               />
             </div>
 
-            <div className="absolute left-30 top-1/3 sm:top-1/4 transform -translate-x-1/2 -translate-y-1/2 -translate-x-16 sm:-translate-x-20 md:-translate-x-24 lg:-translate-x-32 translate-y-12 sm:translate-y-16 md:translate-y-20 lg:translate-y-24 lg:left-90 lg:mt-4">
+            <div className="absolute left-30 top-1/3 sm:top-1/4 transform -translate-x-1/2 -translate-y-1/2 -translate-x-16 sm:-translate-x-20 md:-translate-x-24 lg:-translate-x-32 translate-y-12 sm:translate-y-16 md:translate-y-20 lg:translate-y-24 lg:left-90 lg:mt-4 md:left-82 md:mt-[-90]">
               <Image
                 src="/Frame 73.png"
                 width={150}
                 height={75}
-                className="w-26 h-28 sm:w-20 sm:h-10 md:w-24 md:h-12 lg:w-52 lg:h-34 xl:w-40 xl:h-40 object-contain"
+                className="w-26 h-28 sm:w-20 sm:h-10 md:w-44 md:h-102 lg:w-52 lg:h-34 xl:w-40 xl:h-40 object-contain"
                 alt="decorative frame"
               />
             </div>
           </div>
 
           {/* Spinning shape - Fully responsive positioning */}
-          <div className="absolute top-4/5 right-2 sm:right-4 md:right-8 lg:right-25 xl:right-32 lg:top-110">
+          <div className="absolute top-4/5 right-2 sm:right-4 md:right-8 lg:right-25 xl:right-32 lg:top-110 md:top-100">
             <Image
               src="/shape4.png"
               alt=""
