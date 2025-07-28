@@ -5,6 +5,7 @@ import { IoMenu, IoClose } from 'react-icons/io5';
 import Link from 'next/link'
 import Image from 'next/image'
 import {
+   Instagram,
   Facebook,
   Twitter,
   Linkedin,
@@ -45,7 +46,7 @@ const TeamMemberCard = ({ member }: { member: (typeof teamMembers)[0] }) => (
             <Share2 size={18} className="text-white" />
           </div>
           <ul className="opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 absolute bottom-full left-0 mb-2 space-y-2">
-            <SocialIcon icon={Facebook} href={member.socialLinks.facebook} label={`${member.name}'s Facebook`} />
+            <SocialIcon icon={Instagram} href={member.socialLinks.instagram} label={`${member.name}'s Instagram`} />
             <SocialIcon icon={Twitter} href={member.socialLinks.twitter} label={`${member.name}'s Twitter`} />
             <SocialIcon icon={Linkedin} href={member.socialLinks.linkedin} label={`${member.name}'s LinkedIn`} />
           </ul>
@@ -138,7 +139,7 @@ export default function TeamPage() {
       <div className="min-h-screen flex flex-col justify-between dark:bg-[#0D1116] bg-[#F4F6FB] text-white overflow-x-hidden">
         <div className="relative z-10">
           <header className="bg-white text-black dark:bg-[#30363D]/80 dark:text-white flex justify-between items-center p-3 lg:justify-center">
-            <Link href="/signup" className="ml-16 md:ml-75">Join our community</Link>
+            <Link href="/signup" className="ml-16">Join our community</Link>
             {/* Mobile menu icon */}
             <button
               onClick={() => setIsOpen(true)}
@@ -149,12 +150,12 @@ export default function TeamPage() {
           </header>
 
           {/* Main nav */}
-          <div className="flex flex-col lg:flex-row items-center px-4 sm:px-6 py-4 md:flex-row">
+          <div className="flex flex-col lg:flex-row items-center px-4 sm:px-6 py-4">
             <Image
               src={theme === 'light' ? '/logo2.png' : '/logo.png'}
               width={200}
               height={100}
-              className="block mb-0 ml-[-200] lg:mb-0 w-24 sm:w-32 md:w-48 lg:w-auto lg:ml-0 md:ml-0"
+              className="block mb-0 ml-[-200] lg:mb-0 w-24 sm:w-32 md:w-48 lg:w-auto lg:ml-0"
               alt="logo"
             />
 
