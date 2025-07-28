@@ -138,7 +138,7 @@ export default function TeamPage() {
       <div className="min-h-screen flex flex-col justify-between dark:bg-[#0D1116] bg-[#F4F6FB] text-white overflow-x-hidden">
         <div className="relative z-10">
           <header className="bg-white text-black dark:bg-[#30363D]/80 dark:text-white flex justify-between items-center p-3 lg:justify-center">
-            <Link href="/signup" className="ml-16">Join our community</Link>
+            <Link href="/signup" className="ml-16 md:ml-75">Join our community</Link>
             {/* Mobile menu icon */}
             <button
               onClick={() => setIsOpen(true)}
@@ -149,12 +149,12 @@ export default function TeamPage() {
           </header>
 
           {/* Main nav */}
-          <div className="flex flex-col lg:flex-row items-center px-4 sm:px-6 py-4">
+          <div className="flex flex-col lg:flex-row items-center px-4 sm:px-6 py-4 md:flex-row">
             <Image
               src={theme === 'light' ? '/logo2.png' : '/logo.png'}
               width={200}
               height={100}
-              className="block mb-0 ml-[-200] lg:mb-0 w-24 sm:w-32 md:w-48 lg:w-auto lg:ml-0"
+              className="block mb-0 ml-[-200] lg:mb-0 w-24 sm:w-32 md:w-48 lg:w-auto lg:ml-0 md:ml-0"
               alt="logo"
             />
 
