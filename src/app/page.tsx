@@ -1,3 +1,5 @@
+
+
 'use client';
 import React, { useState } from 'react';
 import '../styles/globals.css'// Tailwind import
@@ -15,21 +17,21 @@ export default function Page() {
   
   return (
     <div className="relative flex flex-col min-h-screen dark:bg-[#0D1116] bg-[#F4F6FB] text-white overflow-x-hidden">
-      <main>
-        {/* Background Image - Mobile Optimized */}
-        <div
-          className="absolute top-35 sm:top-12 md:top-16 lg:top-90 xl:top-24
-             right-0 transform translate-x-1 sm:translate-x-4 md:translate-x-6 lg:translate-x-8
-             bg-cover bg-center z-0
-             w-48 sm:w-80 md:w-96 lg:w-[500px] xl:w-[650px]
-             h-32 sm:h-64 md:h-80 lg:h-96 xl:h-[600px]"
-          style={{ backgroundImage: "url('/Component 15.png')" }}
-        ></div>
+      <main className="relative ">
+        {/* Background Image - Fixed positioning */}
+      <div
+        className="absolute top-24 right-0  
+                  w-40 sm:w-64 md:w-80 lg:w-[480px] xl:w-[600px]
+                  h-32 sm:h-48 md:h-64 lg:h-80 xl:h-[500px]
+                  bg-cover bg-center pointer-events-none hidden sm:block md:top-52"
+        style={{ backgroundImage: "url('/Component 15.png')" }}
+      ></div>
+
 
         {/* Header and Navigation */}
         <div className="relative z-10">
           <header className="bg-white text-black dark:bg-[#30363D]/80 dark:text-white flex justify-between items-center p-3 lg:justify-center">
-            <Link href="/signup" className="dark:text-white text-black text-xs sm:text-base ml-20">Join our community</Link>
+            <Link href="/signup" className="dark:text-white text-black text-xs sm:text-base ml-24 sm:ml-20 md:ml-80 lg:ml-20">Join our community</Link>
             {/* Mobile menu icon */}
             <button
               onClick={() => setIsOpen(true)}
@@ -40,12 +42,12 @@ export default function Page() {
           </header>
 
           {/* Main nav */}
-          <div className="flex flex-col lg:flex-row items-center px-2 sm:px-6 py-2 sm:py-4">
+          <div className="flex flex-col lg:flex-row items-center px-2 sm:px-6 py-2 sm:py-4 md:flex-row">
             <Image
               src={theme === 'light' ? '/logo2.png' : '/logo.png'}
               width={150}
               height={75}
-              className="block mb-0 ml-[-200] lg:mb-0 w-24 sm:w-32 md:w-48 lg:w-auto lg:ml-0 object-contain"
+              className="block mb-0 lg:mb-0 w-24 sm:w-32 md:w-48 lg:w-auto lg:ml-0 object-contain"
               alt="logo"
             />
 
@@ -90,9 +92,9 @@ export default function Page() {
             </div>
           </div>
           
-          {/* Hero Section - Mobile Optimized */}
-          <div className='flex flex-col items-start mt-4 sm:mt-6 md:mt-8 px-3 sm:px-6 md:px-8 lg:px-12 xl:px-16 text-black dark:text-white lg:ml-50'>
-            <h1 className="text-lg sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold mt-2 sm:mt-4 leading-tight">
+          {/* Hero Section - Fixed margins */}
+          <div className='flex flex-col items-start mt-4 sm:mt-6 md:mt-8 px-3 sm:px-6 md:px-8 lg:px-12 xl:px-16 text-black dark:text-white lg:ml-40 md:ml-30'>
+            <h1 className="text-lg sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold mt-2 sm:mt-4 leading-tight max-w-4xl">
               Building the Future, One Mansa at a Time
             </h1>
             <p className="text-xs sm:text-base lg:text-lg mt-2 sm:mt-4 text-black dark:text-gray-300 max-w-2xl">
@@ -100,8 +102,8 @@ export default function Page() {
             </p>
           </div>
           
-          {/* CTA Section - Mobile Optimized */}
-          <div className='flex flex-col items-center mt-20 sm:mt-12 md:mt-16 space-y-3 sm:space-y-4 text-black dark:text-white px-3 sm:px-4'>
+          {/* CTA Section */}
+          <div className='flex flex-col items-center mt-20 sm:mt-12 md:mt-16 space-y-3 sm:space-y-4 text-black dark:text-white px-3 sm:px-4 md:mt-4'>
             <p className='text-[#2EA043] text-xs sm:text-base font-medium '>Join The Community</p>
             <div className='flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4 mt-2'>
               <button className='px-4 sm:px-6 py-2 rounded hover:bg-[#2EA043] transition-colors border border-[#2EA043] text-xs sm:text-base'>
@@ -110,50 +112,43 @@ export default function Page() {
             </div>
           </div>
           
-          {/* Trusted by section - Mobile Optimized */}
-          <p className='dark:text-[#9198A1] text-black text-center px-3 sm:px-6 md:px-8 lg:px-12 mt-6 sm:mt-12 md:mt-16 mb-4 sm:mb-6 text-xs sm:text-base lg:ml-[-500]'>
+          {/* Trusted by section */}
+          <p className='dark:text-[#9198A1] text-black text-center px-3 sm:px-6 md:px-8 lg:px-12 mt-6 sm:mt-12 md:mt-16 mb-4 sm:mb-6 text-xs sm:text-base lg:ml-[-300] lg:mb-[-35]'>
             Trusted by world leading organizations
           </p>
         </div>
       </main>
 
-      {/* Timeline/Progress Section - Mobile Optimized */}
+      {/* Timeline/Progress Section - Simplified */}
       <div className="relative px-3 sm:px-6 md:px-8 lg:px-12 xl:px-16 mt-6 sm:mt-12">
         <div className="flex flex-col space-y-6 sm:space-y-12 md:space-y-16">
           <div className="relative flex items-start space-x-3 sm:space-x-6 md:space-x-8">
-            {/* <div className="block sm:hidden">
-              <Image src="/Gradient.png" alt="" width={2} height={1} className='mt-[-20]'/>
-            </div> */}
-            <div className="hidden sm:block lg:mt-[-400] lg:ml-15">
-              <Image src="/Gradient.png" alt="" width={5} height={5} className='mt-[-20]'/>
+            <div className="hidden sm:block md:hidden lg:block ">
+              <Image src="/Gradient.png" alt="" width={5} height={5} className='lg:mt-[-400] lg:ml-15 md:mt-[-300] md:ml-15'/>
             </div>
-            <div className="flex-1 sm:ml-[-50] sm:mt-[-30] sm:absolute sm:left-24">
+            <div className="flex-1 mt-[-45] ml-[-50] mb-4 md:mt-10 lg:mt-[-50]">
               <Image
                 src="/Component 1.png" 
                 alt="console"
                 width={25}
                 height={25}
-                className='rounded-xl bg-[#7C72FF]/40 backdrop-blur-lg shadow-lg shadow-[#7C72FF]/50 sm:w-[30px] sm:h-[30px] hidden sm:block '
+                className='rounded-xl bg-[#7C72FF]/40 backdrop-blur-lg shadow-lg shadow-[#7C72FF]/50 sm:w-[30px] sm:h-[30px] hidden sm:block md:hidden lg:block '
               />
             </div>
           </div>
         </div>
       </div>
 
-      {/* Community Section - Mobile Optimized */}
+      {/* Community Section - Fixed positioning issues */}
       <section className='mt-12 sm:mt-20 md:mt-24 lg:mt-32 px-3 sm:px-6 md:px-8 lg:px-12 xl:px-16'>
         <div className='flex flex-col lg:flex-row items-start lg:items-center gap-6 sm:gap-8 lg:gap-12'>
           {/* Left Content */}
-          <div className='flex-1 space-y-4 sm:space-y-6'>
-            {/* Timeline dot and icon - Mobile Optimized */}
-            {/* <div className='block sm:hidden'>
-              <Image src="/gradient2.png" alt="" width={2} height={2} className=''/>
-            </div> */}
-            <div className='hidden sm:block lg:mt-[-75] lg:ml-15'>
+          <div className='flex-1 space-y-4 sm:space-y-6 max-w-3xl '>
+            <div className='hidden sm:block md:hidden lg:block lg:mt-[-125] lg:ml-15 md:ml-15 md:mt-[-100]'>
               <Image src="/gradient2.png" alt="" width={5} height={5} className=''/>
             </div>
             
-            <div className="flex items-center space-x-3 sm:space-x-4 lg:ml-10">
+            <div className="flex items-center space-x-3 sm:space-x-4 lg:ml-12 md:ml-12">
               <Image
                 src="/community.png" 
                 alt="community icon"
@@ -161,10 +156,10 @@ export default function Page() {
                 height={30}
                 className='rounded-xl bg-[#3FB950]/40 backdrop-blur-lg shadow-lg shadow-[#3FB950]/50 w-6 h-6 sm:w-10 sm:h-10'
               />
-              <h2 className='text-base sm:text-xl md:text-2xl font-semibold dark:text-white text-black lg:ml-5'>Community</h2>
+              <h2 className='text-base sm:text-xl md:text-2xl font-semibold dark:text-white text-black'>Community</h2>
             </div>
             
-            <div className='space-y-3 sm:space-y-4 text-black dark:text-white ml-10 sm:ml-12 lg:ml-30'>
+            <div className='space-y-3 sm:space-y-4 text-black dark:text-white ml-10 sm:ml-12 lg:ml-35 md:ml-35'>
               <h1 className='text-xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-[#3FB950] leading-tight'>
                 Grow Together, Thrive Together
               </h1>
@@ -174,25 +169,25 @@ export default function Page() {
               </div>
             </div>
 
-            <div className='hidden sm:block lg:mt-[-215] lg:ml-15'>
+            <div className='hidden sm:block md:hidden lg:block  lg:mt-[-215] lg:ml-15'>
               <Image src="/gradient3.png" alt="" width={5} height={10} className=''/>
             </div>
           </div>
           
-          {/* Right Content - Animated Shape - Mobile Optimized */}
-          <div className='flex-shrink-0 w-full lg:w-auto flex justify-center lg:justify-end lg:absolute lg:right-0 lg:mt-88 mt-[-50] mb-4'>
+          {/* Right Content - Fixed positioning */}
+          <div className='flex-shrink-0 w-full lg:w-auto flex justify-center lg:justify-end mt-4  lg:mt-90 md:mt-[-120]'>
             <Image
               src="/shape1.png" 
               alt="animated shape"
               width={150}
               height={150}
-              className='animate-spin-slow w-32 sm:w-64 md:w-72 lg:w-80 xl:w-96 h-auto'
+              className='animate-spin-slow w-32 sm:w-64 md:w-72 lg:w-80 xl:w-96 h-auto max-w-[40vw]'
             />
           </div>
         </div>
 
-        {/* Community Image - Mobile Optimized */}
-        <div className="mt-[-100] sm:mt-12 flex justify-center lg:mt-0 lg:ml-[-90]">
+        {/* Community Image */}
+        <div className="mt-[-100] mb-20 sm:mt-12 flex justify-center lg:mt-0 lg:ml-[-90]">
           <Image
             src="/Frame 30.png" 
             alt="community frame"
@@ -203,7 +198,7 @@ export default function Page() {
         </div>
       </section>
 
-      {/* Mentorship Section - Mobile Optimized */}
+      {/* Mentorship Section - Fixed layout */}
       <section className='mt-12 sm:mt-20 md:mt-24 lg:mt-32 px-3 sm:px-6 md:px-8 lg:px-12 xl:px-16'>
         <div className='space-y-6 sm:space-y-12'>
           {/* Section Header - Mobile Optimized */}
@@ -211,7 +206,7 @@ export default function Page() {
             {/* <div className='block sm:hidden'>
               <Image src="/gradient8.png" alt="" width={3} height={3} className=''/>
             </div> */}
-            <div className='hidden sm:block lg:ml-15 lg:mt-[-80]'>
+            <div className='hidden sm:block md:hidden lg:block   lg:ml-15 lg:mt-[-80]'>
               <Image src="/gradient8.png" alt="" width={5} height={5} className=''/>
             </div>
             <Image
@@ -219,11 +214,11 @@ export default function Page() {
               alt="git icon"
               width={50}
               height={50}
-              className='lg:ml-[-20] ml-[-14] hidden sm:block '
+              className='lg:ml-[-20] ml-[-14] hidden sm:block md:hidden lg:block '
             />
           </div>
           
-          <div className='flex flex-col lg:flex-row items-start lg:items-center gap-6 sm:gap-8 lg:gap-12 lg:mt-[-340]  '>
+          <div className='flex flex-col lg:flex-row items-start lg:items-center gap-6 sm:gap-8 lg:gap-12 lg:mt-[-340] md:mt-[-100] '>
             <div className='flex-1 space-y-3 sm:space-y-4 text-black dark:text-white ml-6 sm:ml-12 lg:ml-50 lg:mt-[-150]'>
               <h1 className='text-xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-[#3FB950] leading-tight'>
                 Mentorship
@@ -281,14 +276,14 @@ guidance, One-on-one feedback sessions.`}
         </div>
       </section>
 
-      {/* Knowledge Hub Section - Mobile Optimized */}
+      {/* Knowledge Hub Section */}
       <section className='mt-12 sm:mt-20 md:mt-24 lg:mt-32 px-3 sm:px-6 md:px-8 lg:px-12 xl:px-16'>
         <div className='space-y-6 sm:space-y-12'>
           {/* Section Header - Mobile Optimized */}
           {/* <div className='block sm:hidden'>
             <Image src="/gradient4.png" alt="" width={3} height={3} className=''/>
           </div> */}
-          <div className='hidden sm:block lg:ml-15 lg:mt-[-20]'>
+          <div className='hidden sm:block md:hidden lg:block  lg:ml-15 lg:mt-[-20]'>
             <Image src="/gradient4.png" alt="" width={5} height={5} className=''/>
           </div>
           
@@ -314,7 +309,7 @@ guidance, One-on-one feedback sessions.`}
               </div>
             </div>
              
-            <div className='flex-shrink-0 w-full lg:w-auto flex justify-center lg:justify-end lg:absolute mt-4'>
+            <div className='flex-shrink-0 w-full lg:w-auto flex justify-center lg:justify-end lg:absolute mt-[-30] '>
               <Image
                 src="/shape3.png" 
                 alt="animated shape"
@@ -325,7 +320,7 @@ guidance, One-on-one feedback sessions.`}
             </div>
           </div>
           
-          <div className='hidden sm:block lg:ml-15 lg:mt-[-180]'>
+          <div className='hidden sm:block md:hidden lg:block  lg:ml-15 lg:mt-[-180]'>
             <Image src="/gradient4.png" alt="" width={5} height={5} className=''/>
           </div>
 
@@ -360,14 +355,14 @@ guidance, One-on-one feedback sessions.`}
         </div>
       </section>
 
-      {/* Collaboration Section - Mobile Optimized */}
+      {/* Collaboration Section */}
       <section className='mt-12 sm:mt-20 md:mt-24 lg:mt-32 px-3 sm:px-6 md:px-8 lg:px-12 xl:px-16'>
         <div className='space-y-6 sm:space-y-12'>
           {/* Section Header - Mobile Optimized */}
           {/* <div className='block sm:hidden'>
             <Image src="/gradient6.png" alt="" width={3} height={3} className=''/>
           </div> */}
-          <div className='hidden sm:block lg:ml-15 lg:mt-[-100]'>
+          <div className='hidden sm:block md:hidden lg:block  lg:ml-15 lg:mt-[-100]'>
             <Image src="/gradient6.png" alt="" width={5} height={5} className=''/>
           </div>
           
@@ -392,7 +387,7 @@ guidance, One-on-one feedback sessions.`}
             </div>
           </div>
           
-          <div className='hidden sm:block lg:ml-15 lg:mt-[-190]'>
+          <div className='hidden sm:block md:hidden lg:block  lg:ml-15 lg:mt-[-190]'>
             <Image src="/gradient6.png" alt="" width={5} height={5} className=''/>
           </div>
 
@@ -407,7 +402,11 @@ guidance, One-on-one feedback sessions.`}
                 className='w-full h-auto rounded-lg shadow-lg object-cover lg:ml-30'
               />
             </div>
-            <div className="lg:col-span-1 lg:absolute lg:right-50 lg:top-[68%] w-[200] mt-[-100] ml-24 lg:w-[400]">
+            <div className="    relative
+    w-[150px] sm:w-[180px] md:w-[300px] lg:w-[400px]
+    mt-[-80px] sm:mt-[-100px] md:mt-[-210px] lg:mt-[-150px]
+    ml-6 sm:ml-10 md:ml-100 lg:ml-50
+    lg:col-span-1 lg:absolute lg:right-50 lg:top-[69%]">
               <Image
                 src="/picture2.png" 
                 alt="collaboration picture 2"
@@ -420,23 +419,23 @@ guidance, One-on-one feedback sessions.`}
         </div>
       </section>
 
-      {/* Global Network Section - Mobile Optimized */}
-      <section className='mt-12 sm:mt-20 md:mt-24 lg:mt-32 px-3 sm:px-6 md:px-8 lg:px-12 xl:px-16'>
+      {/* Global Network Section */}
+       <section className='mt-12 sm:mt-20 md:mt-24 lg:mt-32 px-3 sm:px-6 md:px-8 lg:px-12 xl:px-16'>
         <div className='space-y-6 sm:space-y-12'>
           {/* Section Header - Mobile Optimized */}
           <div className="flex items-center space-x-3 sm:space-x-4 lg:mt-[-50]">
             {/* <div className='block sm:hidden'>
               <Image src="/gradient9.png" alt="" width={3} height={3} className=''/>
             </div> */}
-            <div className='hidden sm:block lg:ml-15 lg:mt-[-150]'>
+            <div className='hidden sm:block md:hidden lg:block lg:ml-15 lg:mt-[-150]'>
               <Image src="/gradient9.png" alt="" width={5} height={5} className=''/>
             </div>
             <Image
               src="/git2.png" 
               alt="global network icon"
-              width={35}
-              height={35}
-              className='lg:ml-[-20] w-8 h-8 sm:w-10 sm:h-10 hidden sm:block '
+              width={50}
+              height={50}
+              className='lg:ml-[-20] ml-[-14] hidden sm:block md:hidden lg:block  '
             />
           </div>
           
@@ -467,8 +466,8 @@ guidance, One-on-one feedback sessions.`}
             title=""
             description={''}
             imageUrl='/Container.png'
-            imageClassName='w-full h-full object-cover lg:ml-100'
-            className=" h-48 sm:h-64 lg:h-80 mt-6 sm:mt-10 lg:mt-20 lg:ml-20"
+            imageClassName='w-2xl h-full object-cover lg:ml-130'
+            className=" h-48 sm:h-64 lg:h-80 mt-6 sm:mt-10 lg:mt-20 lg:ml-10"
             titleClassName=''
             descriptionClassName=""
           />
@@ -507,7 +506,7 @@ guidance, One-on-one feedback sessions.`}
             </div>
           </div>
           
-          <div className='hidden sm:block lg:mt-[-230]'>
+          <div className='hidden sm:block md:hidden lg:block  '>
             <Image src="/gradient7.png" alt="" width={5} height={5} className=''/>
           </div>
 
@@ -531,27 +530,29 @@ guidance, One-on-one feedback sessions.`}
         </div>
       </section>
         
-      {/* Footer - Mobile Optimized */}
-      <footer className="mt-12 sm:mt-16 md:mt-24 dark:bg-gray-900 bg-white p-4 sm:p-8 text-xs sm:text-sm text-gray-400">
-        <div className="flex flex-col md:flex-row justify-between items-center space-y-3 sm:space-y-4 md:space-y-0">
-          <div className="text-center md:text-left dark:text-gray-300 text-black">
-            <p>&copy; 2025 Mansa-to-Mansa. All rights reserved.</p>
-          </div>
-          <div className="flex gap-3 sm:gap-6 dark:text-gray-300 text-black">
-            <a href="https://www.instagram.com/mansa_to_mansa?igsh=MTh6eDFpazY2Njl1Yg%3D%3D&utm_source=qr" className="hover:text-[#3FB950] transition-colors">
-              Instagram
-            </a>
-            <a href="https://x.com/Mansa_to_Mansa" className="hover:text-[#3FB950] transition-colors">
-              X
-            </a>
-            <a href="https://www.linkedin.com/company/mansa-to-mansa/" className="hover:text-[#3FB950] transition-colors">
-              LinkedIn
-            </a>
-          </div>
-        </div>
-      </footer>
-
-      <ScrollToTopButton />
+      {/* Footer */}
+<footer className="mt-16 px-4 py-6 sm:px-8 sm:py-8 text-xs sm:text-sm text-gray-500 dark:text-gray-300 bg-white dark:bg-gray-900">
+  <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+    <p className="text-center md:text-left">
+      &copy; 2025 Mansa-to-Mansa. All rights reserved.
+    </p>
+    <div className="flex gap-4 sm:gap-6">
+      <a href="https://www.instagram.com/mansa_to_mansa?igsh=MTh6eDFpazY2Njl1Yg%3D%3D&utm_source=qr" className="hover:text-[#3FB950] transition-colors">
+        Instagram
+      </a>
+      <a href="https://x.com/Mansa_to_Mansa" className="hover:text-[#3FB950] transition-colors">
+        X
+      </a>
+      <a href="https://www.linkedin.com/company/mansa-to-mansa/" className="hover:text-[#3FB950] transition-colors">
+        LinkedIn
+      </a>
     </div>
-  );
-}
+  </div>
+</footer>
+
+
+    <ScrollToTopButton />
+    </div>
+
+    );
+}  
