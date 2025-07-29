@@ -6,7 +6,6 @@ import Link from 'next/link'
 import Image from 'next/image'
 import {
    Instagram,
-  Facebook,
   Twitter,
   Linkedin,
   Share2,
@@ -15,6 +14,7 @@ import teamMembers from '@/constants/data'
 import ScrollToTopButton from '@/components/ScrollToTopButton'
 import { useTheme } from 'next-themes'
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 const SocialIcon = ({ icon: Icon, href, label }: { icon: any; href: string; label: string }) => (
   <li>
     <a
@@ -46,9 +46,9 @@ const TeamMemberCard = ({ member }: { member: (typeof teamMembers)[0] }) => (
             <Share2 size={18} className="text-white" />
           </div>
           <ul className="opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 absolute bottom-full left-0 mb-2 space-y-2">
-            <SocialIcon icon={Instagram} href={member.socialLinks.instagram} label={`${member.name}'s Instagram`} />
-            <SocialIcon icon={Twitter} href={member.socialLinks.twitter} label={`${member.name}'s Twitter`} />
-            <SocialIcon icon={Linkedin} href={member.socialLinks.linkedin} label={`${member.name}'s LinkedIn`} />
+            <SocialIcon icon={Instagram} href={member.socialLinks.instagram} label={`${member.name} Instagram`} />
+            <SocialIcon icon={Twitter} href={member.socialLinks.twitter} label={`${member.name} Twitter`} />
+            <SocialIcon icon={Linkedin} href={member.socialLinks.linkedin} label={`${member.name} LinkedIn`} />
           </ul>
         </div>
       </div>

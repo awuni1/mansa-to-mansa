@@ -42,7 +42,6 @@ export default function BecomeMemberForm() {
   const [membershipType, setMembershipType] = useState('');
   const [gender, setGender] = useState('');
   const [loading, setLoading] = useState(false);
-  const [success, setSuccess] = useState(false);
   const [error, setError] = useState('');
   const [showModal, setShowModal] = useState(false);
 
@@ -54,7 +53,6 @@ export default function BecomeMemberForm() {
     e.preventDefault();
     setLoading(true);
     setError('');
-    setSuccess(false);
 
     if (!formData.name || !formData.email || !formData.phone || !membershipType || !gender) {
       setError('Please fill in all required fields.');
@@ -63,6 +61,7 @@ export default function BecomeMemberForm() {
     }
 
     const cleanedFormData = Object.fromEntries(
+      // eslint-disable-next-line @typescript-eslint/no-unused-vars
       Object.entries(formData).filter(([_, v]) => v !== '' && v !== undefined)
     );
 
@@ -72,17 +71,21 @@ export default function BecomeMemberForm() {
       gender,
     };
 
-    const { data, error } = await supabase.from('members').insert([submissionData]);
+    try {
+      const { error: insertError } = await supabase.from('members').insert([submissionData]);
 
-    if (error) {
-      console.error('Insert error:', error);
-      setError(error.message || 'Something went wrong. Please try again.');
-    } else {
-      setSuccess(true);
-      setFormData(initialFormState);
-      setMembershipType('');
-      setGender('');
-      setShowModal(true); // Show WhatsApp modal
+      if (insertError) {
+        console.error('Insert error:', insertError);
+        setError(insertError.message || 'Something went wrong. Please try again.');
+      } else {
+        setFormData(initialFormState);
+        setMembershipType('');
+        setGender('');
+        setShowModal(true); // Show WhatsApp modal
+      }
+    } catch (err) {
+      console.error('Unexpected error:', err);
+      setError('Something went wrong. Please try again.');
     }
 
     setLoading(false);
@@ -186,7 +189,7 @@ export default function BecomeMemberForm() {
             >
               &times;
             </button>
-            <h2 className="text-xl font-bold text-center mb-4 text-[#7C72FF]">🎉 You're In!</h2>
+            <h2 className="text-xl font-bold text-center mb-4 text-[#7C72FF]">🎉 You&apos;re In!</h2>
             <p className="text-center text-gray-800 dark:text-gray-200 mb-4">
               Join our WhatsApp group to stay connected with the community.
             </p>
