@@ -180,7 +180,7 @@ const teamMembers = [
   {
     id: 2,
     name: "Dr. Emmanuel Ahene",
-    position: "Advisor",
+    position: "Adviser",
     image: "/Dr. Ahene.jpg?height=712&width=640",
     socialLinks: {
       instagram: "https://www.instagram.com/",
@@ -191,7 +191,7 @@ const teamMembers = [
   {
     id: 3,
     name: "Dr Mikidad Mohammed",
-    position: "Advisor",
+    position: "Adviser",
     image: "/Mikidadu.jpeg?height=712&width=640",
     socialLinks: {
       instagram: "https://www.instagram.com/",
