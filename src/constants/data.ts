@@ -249,7 +249,7 @@ const teamMembers = [
     id: 8,
     name: "Prince Acheampong",
     position: "Project Coordinator",
-    image: "/Prince2.jpg?height=712&width=640",
+    image: "/prince2.jpg?height=712&width=640",
     socialLinks: {
       instagram: "https://www.instagram.com/",
       twitter: "https://twitter.com/",
@@ -260,7 +260,7 @@ const teamMembers = [
     id: 9,
     name: "Alecia Thompson",
     position: "Operations & Communication",
-    image: "/Alecia7.jpg?height=712&width=640",
+    image: "/alecia7.jpg?height=712&width=640",
     socialLinks: {
       instagram: "https://www.instagram.com/alee__411?igsh=dXBqdjJhdDRybjc=",
       twitter: "linkedin.com/in/alecia-thompson-86501368",
