@@ -69,6 +69,7 @@ export default function Page() {
                 <li><Link href="/team" className="hover:underline text-sm lg:text-base transition-colors">TEAM</Link></li>
                 <li><Link href="/community" className="hover:underline text-sm lg:text-base transition-colors">COMMUNITY</Link></li>
                 <li><Link href="/projects" className="hover:underline text-sm lg:text-base">PROJECTS</Link></li>
+                <li><Link href="/events" className="hover:underline text-sm lg:text-base">EVENTS</Link></li>
 
               </ul>
             </nav>
@@ -101,6 +102,7 @@ export default function Page() {
                     <li><Link href="/team" onClick={() => setIsOpen(false)} className="text-base hover:text-gray-300 transition-colors">TEAM</Link></li>
                     <li><Link href="/community" onClick={() => setIsOpen(false)} className="text-base hover:text-gray-300 transition-colors">COMMUNITY</Link></li>
                     <li><Link href="/projects" onClick={() => setIsOpen(false)} className="text-base hover:text-gray-300 transition-colors">PROJECTS</Link></li>
+                    <li><Link href="/events" onClick={() => setIsOpen(false)} className="text-base hover:text-gray-300 transition-colors">EVENTS</Link></li>
 
                   </ul>
                 </nav>
