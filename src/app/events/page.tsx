@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { IoMenu, IoClose, IoCalendar, IoTime, IoLocation, IoVideocam, IoChatbubbles, IoHeart, IoCall } from 'react-icons/io5';
+import { IoMenu, IoClose, IoCalendar, IoTime, IoLocation } from 'react-icons/io5';
 import { useTheme } from 'next-themes';
 import ScrollToTopButton from '@/components/ScrollToTopButton';
 import events from '@/constants/eventsData';
