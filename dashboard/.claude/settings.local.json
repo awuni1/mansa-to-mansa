@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run dev:*)",
+      "Bash(npx next dev:*)",
+      "Bash(npm run build:*)"
+    ],
+    "defaultMode": "acceptEdits",
+    "additionalDirectories": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\mansa\\admin-dashboard"
+    ]
+  }
+}
